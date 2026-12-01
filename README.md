@@ -48,6 +48,8 @@ By continuously monitoring micro-vibrations in wrist nerves and muscles (EMG sig
 * **Verification & Simulation:** Cocotb (Python), Icarus Verilog
 * **ASIC Flow & 3D GDSII Generation:** OpenLane, Tiny Tapeout (`ttsky26d`), SkyWater 130nm PDK
 * **Cloud & IoT Integration:** Edge-to-Cloud Telemetry Architecture
+* <img width="1366" height="768" alt="Screenshot (643)" src="https://github.com/user-attachments/assets/c199a4ba-3989-4f1d-9b44-2e0d323538cc" />
+
 
 ---
 
