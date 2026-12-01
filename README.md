@@ -4,8 +4,8 @@
 [![Docs](https://github.com)](https://github.com)
 [![Test](https://github.com)](https://github.com)
 
-## 🌐 Live 3D Silicon Layout Viewer
-👉 **[Click here to explore the 3D Silicon Chip Layout in your browser](https://tinytapeout.com)**
+ 🌐 Live 3D Silicon Layout Viewer
+https://shanujan2006.github.io/wrist-epilepsy-chip/
 
 ---
 
