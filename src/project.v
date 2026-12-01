@@ -52,11 +52,9 @@ module tt_um_wrist_epilepsy_monitor (
     end
   end
 
-  assign uo_out   = seizure_alarm;
-  assign uo_out   = chip_awake;
+  assign uo_out[0]   = seizure_alarm;
+  assign uo_out[1]   = chip_awake;
   assign uo_out[4:2] = tremor_counter;
   assign uo_out[7:5] = 3'b000;
 
 endmodule
-
-
