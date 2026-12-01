@@ -1,42 +1,57 @@
-![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
+# 🩺 Ultra-Low-Power Wrist Epilepsy Early Warning ASIC (`tt_um_wrist_epilepsy_monitor`)
 
-# Tiny Tapeout Verilog Project Template
+[![GDS](https://github.com)](https://github.com)
+[![Docs](https://github.com)](https://github.com)
+[![Test](https://github.com)](https://github.com)
 
-- [Read the documentation for project](docs/info.md)
+## 🌐 Live 3D Silicon Layout Viewer
+👉 **[Click here to explore the 3D Silicon Chip Layout in your browser](https://tinytapeout.com)**
 
-## What is Tiny Tapeout?
+---
 
-Tiny Tapeout is an educational project that aims to make it easier and cheaper than ever to get your digital and analog designs manufactured on a real chip.
+## 💡 Overview & Real-World Impact
+Epileptic seizures often strike without warning, putting patients at severe risk of injury. This project presents a custom, **ultra-low-power, event-driven Application-Specific Integrated Circuit (ASIC)** designed to be worn comfortably on the underside of the wrist. 
 
-To learn more and get started, visit https://tinytapeout.com.
+By continuously monitoring micro-vibrations in wrist nerves and muscles (EMG signals), this silicon chip detects abnormal pre-seizure tremors **minutes before a full seizure occurs**, providing life-saving early alerts to patients, caregivers, and doctors via **Cloud integration**.
 
-## Set up your Verilog project
+---
 
-1. Add your Verilog files to the `src` folder.
-2. Edit the [info.yaml](info.yaml) and update information about your project, paying special attention to the `source_files` and `top_module` properties. If you are upgrading an existing Tiny Tapeout project, check out our [online info.yaml migration tool](https://tinytapeout.github.io/tt-yaml-upgrade-tool/).
-3. Edit [docs/info.md](docs/info.md) and add a description of your project.
-4. Adapt the testbench to your design. See [test/README.md](test/README.md) for more information.
+## ⚡ Key Technical Features
+* **Ultra-Low-Power Sleep/Wake-Up Architecture:** The chip remains in a near-zero dynamic power **Deep Sleep Mode** during normal resting states (`ui_in <= 90`) and wakes up instantaneously only when abnormal nerve vibrations occur, extending wearable battery life to weeks or months.
+* **Smart False-Alarm Filtering:** Normal daily hand movements (typing, walking, lifting) are filtered out. The early warning alarm (`uo_out`) triggers only after **5 consecutive abnormal nerve tremor cycles** (`ui_in > 185`).
+* **Zero Floating Pin Leakage:** All unused I/O pins are tied directly to ground (`0`) at the hardware level to eliminate static current leakage in the SkyWater 130nm (`sky130A`) silicon process.
+* **Cloud & IoT Connectivity Ready:** The hardware interrupt pin (`uo_out`) connects directly to a low-power BLE/Wi-Fi microcontroller to push real-time emergency alerts, GPS location, and health telemetry to the **Cloud** for remote doctor monitoring.
 
-The GitHub action will automatically build the ASIC files using [LibreLane](https://www.zerotoasiccourse.com/terminology/librelane/).
+---
 
-## Enable GitHub actions to build the results page
+## ☁️ Cloud & Wearable System Architecture
+1. **Wrist Nerve Sensor (EMG):** Captures subtle muscle/nerve micro-vibrations on the underside of the wrist.
+2. **Custom Silicon ASIC (This Chip):** Processes sensor data locally at the edge with minimal current draw and triggers an instant hardware alert (`seizure_alarm = 1`).
+3. **Cloud Health Platform:** Receives the alert via smartphone/BLE gateway, automatically notifying family members, emergency contacts, and logging seizure patterns in the cloud for medical diagnosis.
 
-- [Enabling GitHub Pages](https://tinytapeout.com/faq/#my-github-action-is-failing-on-the-pages-part)
+---
 
-## Resources
+## 📌 Pinout Configuration
 
-- [FAQ](https://tinytapeout.com/faq/)
-- [Digital design lessons](https://tinytapeout.com/digital_design/)
-- [Learn how semiconductors work](https://tinytapeout.com/siliwiz/)
-- [Join the community](https://tinytapeout.com/discord)
-- [Build your design locally](https://www.tinytapeout.com/guides/local-hardening/)
+| Pin | Signal Name | Direction | Description |
+| :--- | :--- | :--- | :--- |
+| `ui_in[7:0]` | `nerve_vibration` | Input | 8-bit digitized EMG nerve/muscle vibration intensity (0–255) |
+| `uo_out` | `seizure_alarm` | Output | **High (1)** triggers buzzer & Cloud emergency alert |
+| `uo_out` | `chip_awake` | Output | **High (1)** when active; **Low (0)** in Deep Sleep Mode |
+| `uo_out[4:2]`| `tremor_counter` | Output | Real-time abnormal pulse confirmation count (0 to 5) |
+| `uo_out[7:5]`| `unused` | Output | Grounded (`0`) for zero static power leakage |
 
-## What next?
+---
 
-- [Submit your design to the next shuttle](https://app.tinytapeout.com/).
-- Edit [this README](README.md) and explain your design, how it works, and how to test it.
-- Share your project on your social network of choice:
-  - LinkedIn [#tinytapeout](https://www.linkedin.com/search/results/content/?keywords=%23tinytapeout) [@TinyTapeout](https://www.linkedin.com/company/100708654/)
-  - Mastodon [#tinytapeout](https://chaos.social/tags/tinytapeout) [@matthewvenn](https://chaos.social/@matthewvenn)
-  - X (formerly Twitter) [#tinytapeout](https://twitter.com/hashtag/tinytapeout) [@tinytapeout](https://twitter.com/tinytapeout)
-  - Bluesky [@tinytapeout.com](https://bsky.app/profile/tinytapeout.com)
+## 🛠️ Tools & Technology Used
+* **Hardware Description Language:** Verilog HDL
+* **Verification & Simulation:** Cocotb (Python), Icarus Verilog
+* **ASIC Flow & 3D GDSII Generation:** OpenLane, Tiny Tapeout (`ttsky26d`), SkyWater 130nm PDK
+* **Cloud & IoT Integration:** Edge-to-Cloud Telemetry Architecture
+
+---
+
+## 👨‍💻 Author
+**Janarthanan Shanujan**  
+*Hardware & AI Systems Developer | Sri Lanka*  
+GitHub: [@SHANUJAN2006](https://github.com)
