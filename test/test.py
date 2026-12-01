@@ -6,7 +6,7 @@ from cocotb.triggers import ClockCycles
 async def test_project(dut):
     dut._log.info("Start Wrist Epilepsy Monitor Test")
 
-    clock = Clock(dut.clk, 10, units="us")
+    clock = Clock(dut.clk, 10, unit="us")
     cocotb.start_soon(clock.start())
 
     # Reset
