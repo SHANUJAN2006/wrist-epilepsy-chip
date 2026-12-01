@@ -1,4 +1,3 @@
-
 yaml_version: 6
 
 project:
@@ -46,3 +45,5 @@ pinout:
   uio[5]: "Unused"
   uio[6]: "Unused"
   uio[7]: "Unused"
+
+
