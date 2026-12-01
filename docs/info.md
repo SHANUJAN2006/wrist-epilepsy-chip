@@ -1,20 +1,12 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+This ultra-low-power ASIC monitors wrist nerve/muscle vibrations (EMG signals) to provide early warnings for epileptic seizures. It uses an event-driven sleep/wake-up architecture to minimize battery current consumption.
 
 ## How to test
 
-Explain how to use your project
+Apply a normal resting vibration signal (< 90) on `ui_in` to verify the chip stays in low-power sleep mode (`uo_out = 0`). Apply consecutive high-amplitude nerve tremor pulses (> 185) on `ui_in` for 5 clock cycles to trigger the early warning alarm (`uo_out = 1`).
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Wrist-worn EMG nerve vibration sensor connected to an 8-bit ADC feeding `ui_in`, and a piezo buzzer or BLE alert module connected to `uo_out`.
+
