@@ -55,7 +55,7 @@ By continuously monitoring micro-vibrations in wrist nerves and muscles (EMG sig
 * <img width="1366" height="768" alt="Screenshot (643)" src="https://github.com/user-attachments/assets/c199a4ba-3989-4f1d-9b44-2e0d323538cc" />
 
 
-##3d out put
+## 3d out put
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9e72dd3f-00a2-4e9a-aa38-46e3a84d67b2" />
 
 
