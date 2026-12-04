@@ -7,6 +7,9 @@
  🌐 Live 3D Silicon Layout Viewer
 https://shanujan2006.github.io/wrist-epilepsy-chip/
 
+🌐 Live Cloud Deployment (AWS Amplify)
+https://wrist-epilepsy-chip.amplify.app/
+
 ---
 
 ## 💡 Overview & Real-World Impact
