@@ -8,7 +8,9 @@
 https://shanujan2006.github.io/wrist-epilepsy-chip/
 
 🌐 Live Cloud Deployment (AWS Amplify)
-https://wrist-epilepsy-chip.amplify.app/
+https://wrist-epilepsy-chip.amplify.app/  
+
+ DOI: 10.5281/zenodo.24820128
 
 ---
 
