@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrist Epilepsy Early Warning Chip</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 20px; }
+        .container { max-width: 800px; margin: auto; background: #1e293b; padding: 30px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.4); }
+        h1 { color: #38bdf8; margin-bottom: 5px; }
+        .author { color: #94a3b8; font-size: 16px; margin-bottom: 20px; }
+        .badge { background: #0284c7; padding: 4px 10px; border-radius: 6px; font-size: 13px; margin-right: 8px; }
+        p { line-height: 1.6; color: #cbd5e1; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 10px; border: 1px solid #334155; text-align: left; }
+        th { background: #0f172a; color: #38bdf8; }
+        .btn { display: inline-block; margin-top: 25px; padding: 12px 24px; background: #22c55e; color: #000; font-weight: bold; text-decoration: none; border-radius: 8px; }
+        .btn:hover { background: #16a34a; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Wrist Epilepsy Early Warning Chip</h1>
+        <div class="author">Designed by <strong>Janarthanan Shanujan</strong></div>
+        <div>
+            <span class="badge">Verilog ASIC</span>
+            <span class="badge">10 MHz Clock</span>
+            <span class="badge">1x1 Tile</span>
+            <span class="badge">Module: tt_um_wrist_epilepsy_monitor</span>
+        </div>
+        <p>Ultra-low-power event-driven ASIC that monitors wrist nerve vibrations to detect early signs of epilepsy.</p>
+        
+        <h3>Chip Pinout Configuration</h3>
+        <table>
+            <tr><th>Pin</th><th>Function</th><th>Direction</th></tr>
+            <tr><td>ui[7:0]</td><td>Nerve Vibration Bits (0 to 7)</td><td>Input</td></tr>
+            <tr><td>uo[0]</td><td>Seizure Early Warning Alarm</td><td>Output</td></tr>
+            <tr><td>uo[1]</td><td>Chip Awake Status</td><td>Output</td></tr>
+            <tr><td>uo[4:2]</td><td>Tremor Counter Bits (0 to 2)</td><td>Output</td></tr>
+            <tr><td>uo[7:5]</td><td>Unused Grounded</td><td>Output</td></tr>
+        </table>
+
+        <a class="btn" href="https://tinytapeout.com" target="_blank">View 3D Silicon Layout (GDS Viewer)</a>
+    </div>
+</body>
+</html>
