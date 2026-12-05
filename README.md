@@ -4,13 +4,13 @@
 [![Docs](https://github.com)](https://github.com)
 [![Test](https://github.com)](https://github.com)
 
- 🌐 Live 3D Silicon Layout Viewer
+ 🌐 Live 3D Silicon Layout Viewer:
 https://shanujan2006.github.io/wrist-epilepsy-chip/
 
-🌐 Live Cloud Deployment (AWS Amplify)
+🌐 Live Cloud Deployment: (AWS Amplify)
 https://wrist-epilepsy-chip.amplify.app/  
 
-🌐doi number:https://doi.org/10.5281/zenodo.24820128
+🌐doi number: https://doi.org/10.5281/zenodo.24820128
 
 ---
 
