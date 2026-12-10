@@ -20,6 +20,11 @@ Epileptic seizures often strike without warning, putting patients at severe risk
 
 By continuously monitoring micro-vibrations in wrist nerves and muscles (EMG signals), this silicon chip detects abnormal pre-seizure tremors **minutes before a full seizure occurs**, providing life-saving early alerts to patients, caregivers, and doctors via **Cloud integration**.
 
+
+QNX 8.0 Real-Time OS Integration
+
+This project integrates QNX SDP 8.0 (Neutrino RTOS) to monitor and evaluate real-time hardware pin states from the custom Sky130A Tiny Tapeout ASIC (wrist-epilepsy-chip).
+
 ---
 
 ## ⚡ Key Technical Features
